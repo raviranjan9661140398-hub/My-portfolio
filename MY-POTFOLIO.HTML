@@ -1,0 +1,237 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ravi Ranjan | Portfolio</title>
+  <style>
+    /* BASIC RESET */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #0f172a;
+      color: #f1f5f9;
+      line-height: 1.6;
+      scroll-behavior: smooth;
+    }
+
+    /* HEADER */
+    header {
+      text-align: center;
+      padding: 60px 20px;
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      border: 5px solid #38bdf8;
+      box-shadow: 0 0 20px #38bdf8;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    header img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 40px #38bdf8;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      margin-top: 20px;
+      color: #38bdf8;
+      animation: slideIn 2s ease-in-out;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #94a3b8;
+      margin-top: 10px;
+    }
+
+    /* NAVBAR */
+    nav {
+      background: #1e293b;
+      display: flex;
+      justify-content: center;
+      gap: 35px;
+      padding: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav a {
+      color: #f1f5f9;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+      text-shadow: 0 0 10px #38bdf8;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 70px 20px;
+      max-width: 1100px;
+      margin: auto;
+      animation: fadeInUp 1.5s ease-in-out;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2.2rem;
+      color: #38bdf8;
+    }
+
+    .skills, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 25px;
+      border-radius: 15px;
+      text-align: center;
+      transition: 0.4s;
+      cursor: pointer;
+    }
+
+    .card:hover {
+      transform: translateY(-8px) scale(1.03);
+      box-shadow: 0px 6px 20px rgba(56, 189, 248, 0.5);
+    }
+
+    /* CONTACT */
+    #contact p {
+      text-align: center;
+      margin: 10px 0;
+    }
+
+    #contact a {
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    #contact a:hover {
+      text-shadow: 0 0 10px #38bdf8;
+    }
+
+    /* FOOTER */
+    footer {
+      background: #1e293b;
+      text-align: center;
+      padding: 20px;
+      color: #94a3b8;
+      margin-top: 50px;
+    }
+
+    footer a {
+      color: #38bdf8;
+      text-decoration: none;
+    }
+
+    /* ANIMATIONS */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideIn {
+      from { transform: translateY(-50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from { transform: translateY(50px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <img src="./photo/MY PIC 2.jpg" alt="Ravi Ranjan Photo">
+    <h1>Ravi Ranjan</h1>
+    <p>Frontend Developer | React | JavaScript | HTML | CSS</p>
+  </header>
+
+  <!-- NAVBAR -->
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+      Hi! I am <b>Ravi Ranjan</b>, a passionate frontend developer who enjoys 
+      building modern, responsive, and user-friendly websites using React, HTML, CSS, 
+      and JavaScript. I love to learn new technologies and bring ideas to life through code.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills">
+      <div class="card">HTML</div>
+      <div class="card">CSS</div>
+      <div class="card">JavaScript</div>
+      <div class="card">React.js</div>
+      <div class="card">Bootstrap</div>
+      <div class="card">Git & GitHub</div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>Amazon Clone</h3>
+        <p>E-commerce UI built using HTML, CSS & JavaScript.</p>
+      </div>
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>Personal portfolio to showcase my skills and projects.</p>
+      </div>
+      <div class="card">
+        <h3>Todo App</h3>
+        <p>Task management app using React.js with local storage.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p><span></span> Email: <a href="mailto:ravi@example.com">ravi@example.com</a></p>
+    <p>💻 GitHub: <a href="https://github.com/">github.com/ravi</a></p>
+    <p>🔗 LinkedIn: <a href="https://linkedin.com/">linkedin.com/in/ravi</a></p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Ravi Ranjan | Made with ❤️ using HTML & CSS</p>
+  </footer>
+
+</body>
+</html>
